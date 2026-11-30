@@ -14,15 +14,16 @@ This project maintains a bilingual Chinese–English user and technical guide, o
 | [ASSET_MANIFEST.md](ASSET_MANIFEST.md) | Illustration and screenshot plan / 素材计划 |
 | [appendices/A-quick-production.html](appendices/A-quick-production.html) | Daily production procedure / 日常生产快速指南 |
 | [appendices/B-new-recipe.html](appendices/B-new-recipe.html) | New product recipe procedure / 新产品配方建立与验证 |
-| [appendices/D-camera-maintenance.html](appendices/D-camera-maintenance.html) | Camera maintenance and recovery (editorial draft) / 相机维护与恢复检查（编辑稿） |
+| [appendices/D-camera-maintenance.html](appendices/D-camera-maintenance.html) | Camera maintenance and recovery / 相机维护与恢复检查 |
+| [appendices/E-troubleshooting.html](appendices/E-troubleshooting.html) | Troubleshooting by symptom / 常见现象与问题排查 |
 | [styles/guide.css](styles/guide.css) | Shared print stylesheet / 共用排版样式 |
 | [assets/README.md](assets/README.md) | Local image dependencies / 本地素材依赖 |
 
 ## Current focus / 当前工作
 
-Phase 2 sample approved. Appendices A and B have four-page illustrated editorial versions. Phase 3A.3: Appendix D has a bilingual text draft; collect the Cameras screenshots and imaging references, then complete its illustrated layout. Camera-utility and hardware maintenance details await equipment-specific confirmation.
+Phase 2 sample approved. Appendices A, B, D and E have bilingual editorial versions (4, 4, 5 and 4 pages). Appendix E covers 20 common symptoms and refers to the operating procedures in A, B and D. Camera-utility settings, hardware maintenance details and real-image publication clearance remain pending. Next focus: develop the main chapters from the existing approved structure.
 
-Phase 2 样稿风格已确定。附录 A、B 已形成四页图文编辑版。Phase 3A.3 附录 D 已形成双语文字初稿；接下来补齐相机页面与成像参考素材，完善图文版。相机参数工具及硬件维护细节待现场确认。
+Phase 2 样稿风格已确定。附录 A、B、D、E 已形成双语编辑版（分别为 4、4、5、4 页）。附录 E 收录 20 种常见现象，并引用 A、B、D 的操作流程。相机参数工具、硬件维护细节及真实图像公开许可仍待确认。下一步按既定结构推进正文。
 
 ## Build / 构建
 
@@ -32,9 +33,10 @@ Use HTML/CSS and WeasyPrint with locally installed Noto Sans CJK SC fonts. With 
 weasyprint appendices/A-quick-production.html appendix-A.pdf
 weasyprint appendices/B-new-recipe.html appendix-B.pdf
 weasyprint appendices/D-camera-maintenance.html appendix-D.pdf
+weasyprint appendices/E-troubleshooting.html appendix-E.pdf
 ```
 
-使用 HTML/CSS 与 WeasyPrint 构建，需本地安装 Noto Sans CJK SC，并将编辑素材包中的配套图片放入 `assets/`。公开仓库不含尚未确认公开许可的素材。
+使用 HTML/CSS 与 WeasyPrint 构建，需本地安装 Noto Sans CJK SC，并将编辑素材包中的配套图片放入 `assets/`。公开仓库不含尚未确认公开许可的素材。附录 E 不依赖图片，可直接构建。
 
 Read the working documents before editing. Keep Chinese and English synchronized. Use only material cleared for public sharing in this repository.
 
