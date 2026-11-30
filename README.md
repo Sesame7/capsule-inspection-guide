@@ -1,9 +1,9 @@
 # 多通道胶囊视觉检测软件 · 用户与技术指南
 # Multi-channel Capsule Vision Inspection · User & Technical Guide
 
-本工程维护一份中英文同步的用户与技术指南，面向生产操作、视觉调试、设备维护及软件使用人员。正文以 Inspect、Recipe、PLC、Records 和 Cameras 五个工作区为主线，结合检测原理、模型应用、图像质量及实用操作附录。
+本工程维护一份中英文同步的用户与技术指南，面向生产操作、视觉调试、设备维护及软件使用人员。正文以 Inspect、Recipe、Connections、Records 和 Cameras 五个工作区为主线，结合检测原理、模型应用、图像质量及实用操作附录。
 
-This project maintains a bilingual Chinese–English user and technical guide, organized around the five software workspaces: Inspect, Recipe, PLC, Records and Cameras. It combines practical operation, inspection principles, model use, image quality and reference appendices.
+This project maintains a bilingual Chinese–English user and technical guide, organized around the five software workspaces: Inspect, Recipe, Connections, Records and Cameras. It combines practical operation, inspection principles, model use, image quality and reference appendices.
 
 ## Working documents / 工作文件
 
@@ -12,12 +12,25 @@ This project maintains a bilingual Chinese–English user and technical guide, o
 | [DOCUMENT_STANDARD.md](DOCUMENT_STANDARD.md) | Editorial and collaboration rules / 编写与协作规范 |
 | [DOCUMENT_OUTLINE.md](DOCUMENT_OUTLINE.md) | Bilingual chapter outline / 双语章节目录 |
 | [ASSET_MANIFEST.md](ASSET_MANIFEST.md) | Illustration and screenshot plan / 素材计划 |
+| [appendices/B-new-recipe.html](appendices/B-new-recipe.html) | New product recipe procedure / 新产品配方建立与验证 |
+| [styles/guide.css](styles/guide.css) | Shared print stylesheet / 共用排版样式 |
+| [assets/README.md](assets/README.md) | Local image dependencies / 本地素材依赖 |
 
 ## Current focus / 当前工作
 
-Confirm the software baseline and prepare the initial material for sections 3.3.2 and 3.5 (masks, bounding boxes and area filtering). Establish a representative bilingual sample before expanding the chapters or selecting a final build system. Then prioritize the everyday operation, new-recipe and camera maintenance appendices (A, B and D) together with their related sections; accumulate troubleshooting cases as they are confirmed.
+Phase 2 sample approved. Phase 3A.1: Appendix B has an illustrated four-page editorial version. Next, prepare Appendix A (daily production) and Appendix D (camera maintenance), together with their related sections. Expand the main technical chapters progressively.
 
-核对软件基准版本并准备 3.3.2 与 3.5 的首批素材（掩膜、外接矩形、面积过滤）。先确定代表性双语样稿，再展开正文和确定最终构建方式。随后优先同步制作日常生产、新配方及相机维护的附录 A、B、D 与关联小节；持续积累已确认的常见问题案例。
+Phase 2 样稿风格已确定。Phase 3A.1 附录 B 已形成四页图文编辑版；接下来优先制作日常生产附录 A 和相机维护附录 D 及关联小节，再逐步完善技术正文。
+
+## Build / 构建
+
+Use HTML/CSS and WeasyPrint with locally installed Noto Sans CJK SC fonts. With the matching local images from the editorial source package in `assets/`:
+
+```sh
+weasyprint appendices/B-new-recipe.html appendix-B.pdf
+```
+
+使用 HTML/CSS 与 WeasyPrint 构建，需本地安装 Noto Sans CJK SC，并将编辑素材包中的配套图片放入 `assets/`。公开仓库不含尚未确认公开许可的素材。
 
 Read the working documents before editing. Keep Chinese and English synchronized. Use only material cleared for public sharing in this repository.
 
