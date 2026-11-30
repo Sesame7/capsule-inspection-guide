@@ -17,6 +17,8 @@ This project maintains a bilingual Chinese–English user and technical guide, o
 | [appendices/C-model-update.html](appendices/C-model-update.html) | Model update and annotation checklist / 模型更新与标注准则检查 |
 | [appendices/D-camera-maintenance.html](appendices/D-camera-maintenance.html) | Camera maintenance and recovery / 相机维护与恢复检查 |
 | [appendices/E-troubleshooting.html](appendices/E-troubleshooting.html) | Troubleshooting by symptom / 常见现象与问题排查 |
+| [appendices/F-parameters-glossary.html](appendices/F-parameters-glossary.html) | Parameters and glossary / 参数与中英文术语 |
+| [chapters/01-overview.html](chapters/01-overview.html) | Overview / 软件概述 |
 | [chapters/02-inspect.html](chapters/02-inspect.html) | Production inspection and statistics / 生产检测与统计 |
 | [chapters/03-recipe-part1.html](chapters/03-recipe-part1.html) | Recipe chapter, sections 3.1–3.3 and 3.5–3.8 / 产品配方正文第一批 |
 | [chapters/03-4-model-training.html](chapters/03-4-model-training.html) | Defect definition, annotation and model training / 缺陷定义与模型训练 |
@@ -28,11 +30,19 @@ This project maintains a bilingual Chinese–English user and technical guide, o
 
 ## Current focus / 当前工作
 
-Phase 2 sample approved. Appendices A–E have bilingual editorial versions (20 pages in total). Chapter 3 has complete editorial coverage of sections 3.1–3.8 (24 pages in two parts; insert section 3.4 between sections 3.3 and 3.5 at assembly). The model-training section uses existing labels as examples and teaches annotation consistency, grouped dataset splits and evaluation. Chapter 6 now has a 13-page bilingual editorial version covering sections 6.1–6.4. Chapter 2 now has a nine-page bilingual editorial version covering sections 2.1–2.4. Chapter 5 now has a ten-page bilingual editorial version covering records, reports and quality analysis. Chapter 4 now has a six-page bilingual editorial version. Next focus: the introductory chapter and Appendix F (parameters and bilingual glossary), followed by integrated review and assembly. Camera-utility settings, hardware-specific procedures and real-image publication clearance remain pending.
+**v0.9 · 2026-11-30** — Complete 94-page bilingual internal review edition: Chapters 1–6 and Appendices A–F. Case examples are integrated into the main chapters. The complete editorial source package includes the assembly script, all referenced local presentation assets and the page index. The public repository contains the editorial text and shared styles, not the restricted assets or full internal PDF.
 
-Phase 2 样稿风格已确定。附录 A–E 已形成双语编辑版（共 20 页）。第 3 章 3.1–3.8 已全部形成编辑稿（两部分共 24 页，整合时将 3.4 插入 3.3 和 3.5 之间）。模型训练部分以现有标签为实例，重点介绍标注一致性、按组划分数据和评价方法。第 6 章 6.1–6.4 已形成十三页双语编辑稿。第 2 章 2.1–2.4 已形成九页双语编辑稿。第 5 章已形成十页双语编辑稿，涵盖记录、报告及质量分析。第 4 章已形成六页双语编辑稿。下一步完成软件概述及附录 F（参数与中英文术语），随后进行整合审阅与构建。相机参数工具、硬件维护细节及真实图像公开许可仍待确认。
+**v0.9 · 2026-11-30** — 已完成 94 页双语内部审阅版，包含第 1–6 章和附录 A–F，缺陷案例并入正文。完整编辑源包包含统一构建脚本、实际引用的本地素材及页码索引。公开仓库保留可公开的正文与排版规范，不收录受限素材及完整内部 PDF。
+
+Next: review the integrated edition, complete high-value screenshots where available, and confirm image publication permission. See [MAINTENANCE.md](MAINTENANCE.md).
+
+下一步：审阅完整合订稿、按实际价值补充必要截图、确认素材公开许可。长期维护见 [MAINTENANCE.md](MAINTENANCE.md)。
 
 ## Build / 构建
+
+For the complete PDF, use the matching full editorial source ZIP and run `python build_guide.py --output capsule-inspection-guide.pdf`. The script regenerates cover, contents, continuous folios, figure numbers and bookmarks. The complete ZIP is maintained separately from this public repository.
+
+完整 PDF：解压最新版完整编辑源包后，运行 `python build_guide.py --output capsule-inspection-guide.pdf`。封面、目录、连续页码、图号与书签自动生成。完整源包与公开仓库分开维护。
 
 Use HTML/CSS and WeasyPrint with locally installed Noto Sans CJK SC fonts. With the matching local images from the editorial source package in `assets/`:
 
@@ -42,6 +52,8 @@ weasyprint appendices/B-new-recipe.html appendix-B.pdf
 weasyprint appendices/C-model-update.html appendix-C.pdf
 weasyprint appendices/D-camera-maintenance.html appendix-D.pdf
 weasyprint appendices/E-troubleshooting.html appendix-E.pdf
+weasyprint appendices/F-parameters-glossary.html appendix-F.pdf
+weasyprint chapters/01-overview.html chapter-01.pdf
 weasyprint chapters/02-inspect.html chapter-02.pdf
 weasyprint chapters/03-recipe-part1.html chapter-03-part1.pdf
 weasyprint chapters/03-4-model-training.html chapter-03-section-4.pdf
