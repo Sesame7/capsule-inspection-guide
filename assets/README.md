@@ -114,3 +114,26 @@ The matching local editorial source package contains the following illustrations
 | ch34-omit.png | IN-06/13-warp-omit/detail.png |
 | ch34-export.png | TR-07/screens/export-table.png |
 | ch34-import.png | TR-07/screens/inspection-model-controls.png |
+
+## Chapter 6 / 第 6 章
+
+The local Chapter 6 editorial package reuses the reviewed Appendix D assets. Inline optics diagrams are conceptual illustrations. All referenced PNGs stay local pending publication clearance. Camera configuration utility screenshots and equipment-specific maintenance validation remain pending.
+
+| Relative filename | Asset source |
+| --- | --- |
+| ch06-workspace.png | UI-25/cameras-workspace.png |
+| ch06-source-cards.png | UI-25/source-cards.png |
+| ch06-connect.png | UI-26/connection-actions.png |
+| ch06-reference-actions.png | UI-26/reference-actions.png |
+| ch06-browsing.png | UI-27/folder-browsing.png |
+| ch06-imported.png | UI-27/imported-reference.png |
+| ch06-roi-handles.png | UI-28/canvas-handles.png |
+| ch06-numeric.png | UI-28/numeric-draft.png |
+| ch06-apply.png | UI-28/apply-and-save.png |
+| ch06-original.png | OP-09/originals/cam1-cycle-1129.png |
+| ch06-position.png | OP-09/01-position-and-coverage.png |
+| ch06-reflections.png | OP-09/02-brightness-and-reflections.png |
+| ch06-fine-detail.png | OP-09/03-fine-detail.png |
+| ch06-color.png | OP-09/04-color.png |
+| ch06-obstructed.png | OP-09/05-obstructed-view.png |
+| ch06-reassign.png | UI-29/fixture-device-list.png |
