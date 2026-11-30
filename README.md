@@ -12,15 +12,16 @@ This project maintains a bilingual Chinese–English user and technical guide, o
 | [DOCUMENT_STANDARD.md](DOCUMENT_STANDARD.md) | Editorial and collaboration rules / 编写与协作规范 |
 | [DOCUMENT_OUTLINE.md](DOCUMENT_OUTLINE.md) | Bilingual chapter outline / 双语章节目录 |
 | [ASSET_MANIFEST.md](ASSET_MANIFEST.md) | Illustration and screenshot plan / 素材计划 |
+| [appendices/A-quick-production.html](appendices/A-quick-production.html) | Daily production procedure (editorial draft) / 日常生产快速指南（编辑稿） |
 | [appendices/B-new-recipe.html](appendices/B-new-recipe.html) | New product recipe procedure / 新产品配方建立与验证 |
 | [styles/guide.css](styles/guide.css) | Shared print stylesheet / 共用排版样式 |
 | [assets/README.md](assets/README.md) | Local image dependencies / 本地素材依赖 |
 
 ## Current focus / 当前工作
 
-Phase 2 sample approved. Phase 3A.1: Appendix B has an illustrated four-page editorial version. Next, prepare Appendix A (daily production) and Appendix D (camera maintenance), together with their related sections. Expand the main technical chapters progressively.
+Phase 2 sample approved. Phase 3A.1: Appendix B has an illustrated four-page editorial version. Phase 3A.2: Appendix A now has a bilingual text draft. Collect the Inspect and Records assets, verify actual control captions, and complete its illustrated layout. Then proceed to Appendix D and the related chapters.
 
-Phase 2 样稿风格已确定。Phase 3A.1 附录 B 已形成四页图文编辑版；接下来优先制作日常生产附录 A 和相机维护附录 D 及关联小节，再逐步完善技术正文。
+Phase 2 样稿风格已确定。Phase 3A.1 附录 B 已形成四页图文编辑版；Phase 3A.2 附录 A 已形成双语文字初稿；接下来补齐 Inspect、Records 素材，核对实际控件文字并完善图文版，再推进附录 D 及关联正文。
 
 ## Build / 构建
 
