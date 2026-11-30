@@ -84,3 +84,33 @@ The local Chapter 3 editorial package contains the matching illustrations for se
 | ch03-hue.png | UI-12/hue-controls.png |
 | ch03-color-workspace.png | UI-12/color-workspace.png |
 | ch03-archive.png | Appendix B / B-archive-process.png |
+
+## Section 3.4 and Appendix C / 第 3.4 节与附录 C
+
+The matching local editorial source package contains the following illustrations. All project images, commercial-tool screenshots and measured evaluation figures remain local until publication is cleared. The two HTML files share the local Dent and polygon Spot figures. The dataset split illustration is authored as HTML, not measured data.
+
+| Relative filename | Review source |
+| --- | --- |
+| ch34-ref-ok.png | IN-05/01-reference-ok/detail.png |
+| ch34-spot-mask.png | IN-05/02-small-spot/detail.png |
+| ch34-hair.png | IN-05/03-hair/detail.png |
+| ch34-break.png | TR-02/04-break/detail.png |
+| ch34-dent.png | TR-02/05-dent/detail.png |
+| ch34-warp.png | TR-02/06-warp/detail.png |
+| ch34-spot-polygon.png | TR-02/14-polygon-spot/detail.png |
+| ch34-overlap.png | TR-03/07-overlap/detail.png |
+| ch34-multi.png | TR-03/08-break-and-dent/detail.png |
+| ch34-related.png | TR-03 related-exposure comparison |
+| ch34-dataset.png | TR-01/screens/image-grid.png |
+| ch34-auto.png | TR-04/screens/auto-dialog.png |
+| ch34-review.png | TR-04/review-regions.png |
+| ch34-train-config.png | TR-05/screens/configuration.png |
+| ch34-train-result.png | TR-05/screens/status-and-loss.png |
+| ch34-eval-image.png | TR-06/screens/test-image-results.png |
+| ch34-eval-item.png | TR-06/screens/test-item-results.png |
+| ch34-image-matrix.svg | Local diagram derived from designated test-set image-level outcomes |
+| ch34-match.png | IN-06/11-spot-match/detail.png |
+| ch34-over.png | IN-06/12-break-over/edge-detail-4x.png |
+| ch34-omit.png | IN-06/13-warp-omit/detail.png |
+| ch34-export.png | TR-07/screens/export-table.png |
+| ch34-import.png | TR-07/screens/inspection-model-controls.png |
