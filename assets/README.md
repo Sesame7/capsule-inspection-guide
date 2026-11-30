@@ -153,3 +153,19 @@ The local Chapter 2 editorial package reuses the Appendix A review evidence. The
 | ch02-ready.png | UI-06/ready-controls.png |
 | ch02-running.png | UI-06/running-controls.png |
 | ch02-exposures.png | UI-04/recorded: four original CH06 crops in exposure order, with white gutters |
+
+## Chapter 5 / 第 5 章
+
+The local Chapter 5 editorial package reuses the Appendix A Records evidence and section 3.4 evaluation examples. Report illustrations show the relevant portions of the redacted historical exports. All photographs, screenshots and actual business figures remain local until publication is cleared.
+
+| Relative filename | Review source |
+| --- | --- |
+| ch05-records.png | UI-19/batches.png |
+| ch05-tabs.png | UI-19/records-tabs.png |
+| ch05-filters.png | UI-19/records-filters.png |
+| ch05-batch-run.png | UI-20/batch-and-run.png |
+| ch05-gallery.png | UI-21/four-exposure-gallery.png |
+| ch05-production-report.png | RP-01/production-report-redacted.pdf (rendered excerpt) |
+| ch05-defect-report.png | RP-02/defect-classification-report-redacted.pdf (rendered excerpt) |
+| ch05-over.png | Section 3.4 local ch34-over.png / IN-06 |
+| ch05-omit.png | Section 3.4 local ch34-omit.png / IN-06 |
