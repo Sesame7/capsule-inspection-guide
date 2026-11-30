@@ -169,3 +169,7 @@ The local Chapter 5 editorial package reuses the Appendix A Records evidence and
 | ch05-defect-report.png | RP-02/defect-classification-report-redacted.pdf (rendered excerpt) |
 | ch05-over.png | Section 3.4 local ch34-over.png / IN-06 |
 | ch05-omit.png | Section 3.4 local ch34-omit.png / IN-06 |
+
+## Chapter 4 / 第 4 章
+
+No image dependencies. Uses inline HTML/CSS conceptual flow diagrams and tables. Connections screenshots (UI-15–UI-17) may be added after the consolidated asset review; optional Web screenshot UI-18 is deferred.
