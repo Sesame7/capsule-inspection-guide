@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>附录 A · 日常生产快速指南</title>
+<link rel="stylesheet" href="../styles/guide.css">
+<style>@page { @bottom-left { content: "附录 A  /  APPENDIX A"; } }</style>
+</head>
+<body>
+<!-- Editorial draft: verified against software 4a0fdc6; add actual captures after asset review. -->
+<section class="page" id="A-1">
+<div class="kicker">附录 A / APPENDIX A</div>
+<h1>日常生产快速指南</h1>
+<div class="subtitle">Quick Production Guide</div>
+<p>适用于已完成相机、检测配方及设备通信配置的生产设备。使用 Operator 或更高权限账户，在 Inspect 页面完成日常生产操作。</p>
+<p class="en">For production systems with camera, recipe and equipment communication settings in place. Sign in as Operator or higher and perform daily production operations in Inspect.</p>
+<div class="step"><div class="num">1</div><div>
+<h2>确认产品并选择配方<span class="suben">Confirm the product and select a recipe</span></h2>
+<p>按设备正常流程确认设备停止、检测处于停止状态。在 Inspect 的配方列表中选择与当前产品及规格相符的已验证配方，等待准备完成。若配方包含工艺覆盖值，等待工艺参数应用完成。</p>
+<p class="en">Confirm that the equipment and inspection are stopped using the normal operating procedure. In Inspect, select the validated recipe matching the current product and specification, and wait for preparation. If the recipe contains process overrides, wait for their application to complete.</p>
+</div></div>
+<!-- UI-06: use actual stopped header and recipe selector. -->
+<div class="step"><div class="num">2</div><div>
+<h2>设置批号<span class="suben">Set the Batch ID</span></h2>
+<p>在 Batch ID 旁点击 Edit，输入生产批号，按需要填写产品名称、规格和备注，点击 Set Batch ID。使用新的批号建立独立批次；选择已有批号继续累积该批次的统计与运行记录。</p>
+<p class="en">Click Edit beside Batch ID. Enter the production batch identifier and, as needed, the product name, specification and notes. Click Set Batch ID. Use a new identifier for a separate batch, or select an existing identifier to continue its accumulated statistics and run records.</p>
+</div></div>
+<!-- UI-05: batch editor showing representative generic values. -->
+<div class="step"><div class="num">3</div><div>
+<h2>启动检测<span class="suben">Start inspection</span></h2>
+<p>确认配方、批号及启动条件，点击 Start。等待相机连接和模型初始化完成，确认软件进入运行状态后，再按设备正常流程开始拍照触发。在组检测模式下，从新一组的首次触发开始生产。</p>
+<p class="en">Check the recipe, batch and readiness, then click Start. Wait for camera connection and model initialization. Once inspection is running, begin camera triggering according to the normal equipment procedure. In group inspection mode, begin with the first trigger of a new group.</p>
+</div></div>
+<div class="flow"><div>选择配方<span>Select recipe</span></div><b>→</b><div>设置批号<span>Set batch</span></div><b>→</b><div>启动检测<span>Start</span></div><b>→</b><div>开始生产<span>Production</span></div></div>
+</section>
+<section class="page" id="A-2">
+<div class="kicker">附录 A / APPENDIX A</div>
+<h1>监控与结束生产</h1><div class="subtitle">Monitor and Finish Production</div>
+<div class="step"><div class="num">4</div><div>
+<h2>观察检测状态<span class="suben">Monitor inspection status</span></h2>
+<p>确认相机图像正常更新，检查通道结果、生产统计、结果发送状态和报警信息。发现持续异常时，按设备正常流程停止生产，并检查相应状态及记录。</p>
+<p class="en">Check that camera images update normally. Review channel results, production statistics, result reporting status and alarms. If an abnormal condition persists, stop production using the normal equipment procedure and review the relevant status and records.</p>
+</div></div>
+<!-- UI-03 and UI-04: choose full portrait view for chapter 2; readable controls crop in appendix. -->
+<table><thead><tr><th>显示 / Display</th><th>含义 / Meaning</th></tr></thead><tbody>
+<tr><td><b>OK</b></td><td>通过检测。<span class="en">Accepted by inspection.</span></td></tr>
+<tr><td><b>NG</b></td><td>需要剔除；可通过记录查看缺陷或异常原因。<span class="en">Rejection requested; review the records for findings or abnormal conditions.</span></td></tr>
+<tr><td><b>EMPTY</b></td><td>检测确认的空位。<span class="en">Verified empty position.</span></td></tr>
+<tr><td><b>Groups / Cycles</b></td><td>组模式按已完成归属的检测组统计，每组每通道计一次；逐周期模式按检测周期统计。<span class="en">Group mode counts completed attributable groups, once per channel per group. Cycle mode counts inspection occurrences.</span></td></tr>
+</tbody></table>
+<p>四次曝光模式下，每个通道的四格指示灯分别对应四次曝光；完成组的实时图像显示第四次曝光。查看单粒胶囊的其他曝光图像，可进入 Records 的 NG 页面查阅相应存档。</p>
+<p class="en">In four-exposure mode, the four indicators for each channel correspond to the four exposures. The live image for a completed group shows its fourth exposure. Review the corresponding archived images in Records → NG to see other exposures of a rejected capsule.</p>
+<div class="step"><div class="num">5</div><div>
+<h2>停止检测并处理批次<span class="suben">Stop inspection and manage the batch</span></h2>
+<p>按设备正常流程结束生产与拍照触发。在 Inspect 点击 Stop，等待检测停止。临时停产时保留当前批号，下次启动继续累计；结束批次时，点击 Batch ID 旁的 Edit，选择 End Batch 并确认。</p>
+<p class="en">Finish production and camera triggering according to the normal equipment procedure. Click Stop in Inspect and wait for inspection to stop. Keep the current Batch ID for a temporary interruption to continue its totals next time. To finish the batch, click Edit beside Batch ID, select End Batch and confirm.</p>
+</div></div>
+</section>
+<section class="page" id="A-3">
+<div class="kicker">附录 A / APPENDIX A</div>
+<h1>记录查询与报告</h1><div class="subtitle">Records and Reports</div>
+<div class="step"><div class="num">6</div><div>
+<h2>查询批次及运行记录<span class="suben">Review batches and runs</span></h2>
+<p>进入 Records → Batches，按日期或批号筛选，选择需要查询的批次。展开批次查看各次 Run、检测数量、OK、NG 和合格率。</p>
+<p class="en">Open Records → Batches. Filter by date or batch identifier and select the required batch. Expand it to review its runs, inspected quantities, OK, NG and pass rate.</p>
+</div></div>
+<!-- UI-19 / UI-20: Records filters and expanded batch. -->
+<div class="step"><div class="num">7</div><div>
+<h2>回看 NG 胶囊<span class="suben">Review rejected capsules</span></h2>
+<p>在 Records → NG 中按批号和日期查找记录，选择胶囊查看已有的四次曝光图像、缺陷框和面积信息。需要查询单次检测的通道结果时，使用 Cycles；选择对应相机或通道后，可通过 Open Image 查看已关联的原图。</p>
+<p class="en">In Records → NG, find records by batch and date. Select a capsule to review its available four-exposure images, defect boxes and area information. For individual inspection occurrences, use Cycles; select a camera or channel and use Open Image to view its linked original image.</p>
+</div></div>
+<!-- UI-21: genuine archived NG example. -->
+<div class="step"><div class="num">8</div><div>
+<h2>导出 PDF 报告<span class="suben">Export PDF reports</span></h2>
+<p>在 Batches 选择批次后点击 PDF，保存生产报告。在 NG 选择属于目标批次的 NG 胶囊后点击 PDF，保存缺陷分类报告。两种报告均覆盖相应完整批次。导出前选择所需语言：简体中文界面生成中文报告，其他界面语言生成英文报告。</p>
+<p class="en">In Batches, select a batch and click PDF to save the production report. In NG, select a rejected capsule belonging to the required batch and click PDF to save its defect classification report. Both reports cover the full corresponding batch. Before export, select the desired language: Simplified Chinese UI produces Chinese reports; other UI languages produce English reports.</p>
+</div></div>
+<!-- RP-01: real anonymized example, excerpt if needed. -->
+<div class="keyline"><p><b>生产报告：</b>检测数量 = OK + NG；合格率 = OK ÷ 检测数量。组模式的空位单独统计。</p><p class="en"><b>Production report:</b> Inspected = OK + NG; Pass Rate = OK ÷ Inspected. Empty positions are counted separately in group mode.</p></div>
+<p class="small footerline">相关章节：第 2 章 生产检测 · 第 5 章 生产记录<br>Related sections: Chapter 2 Inspect · Chapter 5 Records</p>
+</section>
+</body>
+</html>
