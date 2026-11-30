@@ -137,3 +137,19 @@ The local Chapter 6 editorial package reuses the reviewed Appendix D assets. Inl
 | ch06-color.png | OP-09/04-color.png |
 | ch06-obstructed.png | OP-09/05-obstructed-view.png |
 | ch06-reassign.png | UI-29/fixture-device-list.png |
+
+## Chapter 2 / 第 2 章
+
+The local Chapter 2 editorial package reuses the Appendix A review evidence. The Inspect captures are from Folder Replay; the four-exposure composite is from a separate archived group. The lamp and accounting diagrams are explanatory illustrations. PNGs remain local pending publication clearance.
+
+| Relative filename | Review source |
+| --- | --- |
+| ch02-inspect.png | UI-03/inspect-running.png |
+| ch02-camera.png | UI-03/camera-1.png |
+| ch02-statistics.png | UI-03/production-statistics.png |
+| ch02-pending.png | UI-04/pending-lamps.png |
+| ch02-batch-new.png | UI-05/batch-dialog.png |
+| ch02-batch-continue.png | UI-05/continue-existing-batch.png |
+| ch02-ready.png | UI-06/ready-controls.png |
+| ch02-running.png | UI-06/running-controls.png |
+| ch02-exposures.png | UI-04/recorded: four original CH06 crops in exposure order, with white gutters |
