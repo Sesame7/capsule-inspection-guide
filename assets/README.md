@@ -63,3 +63,24 @@ The five-page Appendix D uses the local editorial source package. The camera-con
 ## Appendix E / 附录 E
 
 No image dependencies. References Appendices A, B and D for operating procedures instead of duplicating screenshots.
+
+## Chapter 3 / 第 3 章
+
+The local Chapter 3 editorial package contains the matching illustrations for sections 3.1–3.3 and 3.5–3.8. The inline SVGs explain the general vision tasks and hue scale. The PNGs are existing reviewed captures and inspection examples; the group comparison SVG contains measured-case figures. These files remain local until publication is cleared.
+
+| Relative filename | Asset source |
+| --- | --- |
+| ch03-workspace.png | UI-07/recipe-workspace.png |
+| ch03-duplicate.png | UI-08/duplicate-dialog.png |
+| ch03-select.png | UI-08/reselected-controls.png |
+| ch03-model.png | UI-09/model-and-labels.png |
+| ch03-mask-box.png | IN-03/mask-and-box.png |
+| ch03-reference.png | UI-07/source/reference.png |
+| ch03-labels.png | UI-10/label-controls.png |
+| ch03-filter.png | IN-04/filter-comparison.png |
+| ch03-four-exposures.png | UI-21/four-exposure-gallery.png |
+| ch03-group-comparison.svg | Phase 1B recorded and offline group comparison |
+| ch03-size.png | Appendix B / B-tuning.png |
+| ch03-hue.png | UI-12/hue-controls.png |
+| ch03-color-workspace.png | UI-12/color-workspace.png |
+| ch03-archive.png | Appendix B / B-archive-process.png |
