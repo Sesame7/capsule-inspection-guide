@@ -19,3 +19,27 @@ The local editorial source package includes the following PNG files, placed in t
 | B-archive-process.png | UI-07 | Image archive and Process controls |
 
 These images are currently delivered through the local editorial package, not the public repository. Use the matching package to build the illustrated PDF.
+
+## Appendix A / 附录 A
+
+The local Appendix A editorial source package contains the following exact presentation PNGs. The Inspect example uses Folder Replay; the Records and report illustrations use a separate historical trial. Keep the images and actual business figures local until publication is cleared.
+
+| Relative filename | Asset ID / source |
+| --- | --- |
+| ready.png | UI-06 ready-controls |
+| new-batch.png | UI-05 batch-dialog |
+| continue-batch.png | UI-05 continue-existing-batch |
+| inspect-running.png | UI-03 inspect-running |
+| statistics.png | UI-03 production-statistics |
+| end-batch.png | UI-05 end-batch-confirmation |
+| filters.png | UI-19 records-filters |
+| batch-run.png | UI-20 batch-and-run |
+| gallery.png | UI-21 four-exposure-gallery |
+| production-report.png | RP-01 batch-total-excerpt |
+| defect-report.png | RP-02 batch-total-excerpt |
+
+The public text version omits the measured region areas from the historical example table pending clearance. The local editorial version retains the measured values.
+
+## Appendix D / 附录 D
+
+Pending UI-25, UI-26, UI-27, UI-28 and OP-09. UI-29 and OP-08 require suitable verified equipment context. The text draft currently builds without image dependencies; insert approved screenshots after review.
