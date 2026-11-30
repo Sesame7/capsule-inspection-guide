@@ -42,4 +42,24 @@ The public text version omits the measured region areas from the historical exam
 
 ## Appendix D / 附录 D
 
-Pending UI-25, UI-26, UI-27, UI-28 and OP-09. UI-29 and OP-08 require suitable verified equipment context. The text draft currently builds without image dependencies; insert approved screenshots after review.
+The five-page Appendix D uses the local editorial source package. The camera-configuration utility (OP-08) and equipment-specific restoration sequence remain pending on-site confirmation. Keep real images and derived screenshots local until publication is cleared.
+
+| Relative filename | Review source |
+| --- | --- |
+| D-reference.png | OP-09/00-recorded-ok-channel.png |
+| D-position.png | OP-09/01-position-and-coverage.png |
+| D-reflections.png | OP-09/02-brightness-and-reflections.png |
+| D-detail.png | OP-09/03-fine-detail.png |
+| D-workspace.png | UI-25/cameras-workspace.png |
+| D-connect.png | UI-26/connection-actions.png |
+| D-image-actions.png | UI-26/reference-actions.png |
+| D-imported.png | UI-27/imported-reference.png |
+| D-fit.png | UI-27/fit-and-actual-size.png |
+| D-roi-draft.png | UI-28/canvas-handles.png |
+| D-numeric-draft.png | UI-28/numeric-draft.png |
+| D-numeric-restored.png | UI-28/numeric-restored.png |
+| D-device-selector.png | UI-29/fixture-device-list.png |
+
+## Appendix E / 附录 E
+
+No image dependencies. References Appendices A, B and D for operating procedures instead of duplicating screenshots.
