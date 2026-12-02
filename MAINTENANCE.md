@@ -1,6 +1,6 @@
 # 文档维护与导出 / Maintenance and Export
 
-Baseline: **v0.9 · 2026-11-30 · 94-page bilingual internal review**.
+Baseline: **v0.9.1 · 2026-12-02 · 94-page bilingual internal review**.
 
 ## 工作基线 / Working baseline
 
@@ -23,11 +23,11 @@ Unzip the latest complete editorial source package. Install Python 3, Noto Sans 
 
 ```sh
 python -m pip install -r requirements.txt
-python build_guide.py --output capsule-inspection-guide.pdf --version "2026.11 · v0.9"
+python build_guide.py --output capsule-inspection-guide.pdf --version "2026.12 · v0.9.1"
 ```
 
 The script assembles section 3.4 between sections 3.3 and 3.5, generates cover/contents, figure numbers, continuous page numbers and bookmarks, and writes a JSON page index. When chapters are added or removed, also update the builder's PARTS and TITLES and its contents layout. A fresh conversation may use this repository link plus the current complete source package and the requested change; it need not inherit the original discussion.
 
 ## 审阅状态 / Review status
 
-The first integrated edition is available locally. Connections, Cycles, alarm/audit and account-menu screenshots may be supplemented where useful. Camera-specific maintenance details and image publication rights remain subject to confirmation. Preserve the existing editorial rule: concise positive descriptions, verified operating semantics, and no invented interface or results.
+The updated v0.9.1 integrated edition is available locally. Its changes are limited to §1.2.3 and edition metadata; existing screenshots are retained. Connections, Cycles, alarm/audit and account-menu screenshots may be supplemented where useful. Camera-specific maintenance details and image publication rights remain subject to confirmation. Preserve the existing editorial rule: concise positive descriptions, verified operating semantics, and no invented interface or results.
