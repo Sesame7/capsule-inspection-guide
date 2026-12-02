@@ -30,9 +30,13 @@ This project maintains a bilingual Chinese–English user and technical guide, o
 
 ## Current focus / 当前工作
 
-**v0.9 · 2026-11-30** — Complete 94-page bilingual internal review edition: Chapters 1–6 and Appendices A–F. Case examples are integrated into the main chapters. The complete editorial source package includes the assembly script, all referenced local presentation assets and the page index. The public repository contains the editorial text and shared styles, not the restricted assets or full internal PDF.
+**v0.9.1 · 2026-12-02** — Complete 94-page bilingual internal review edition: Chapters 1–6 and Appendices A–F. Case examples are integrated into the main chapters. The complete editorial source package includes the assembly script, all referenced local presentation assets and the page index. The public repository contains the editorial text and shared styles, not the restricted assets or full internal PDF.
 
-**v0.9 · 2026-11-30** — 已完成 94 页双语内部审阅版，包含第 1–6 章和附录 A–F，缺陷案例并入正文。完整编辑源包包含统一构建脚本、实际引用的本地素材及页码索引。公开仓库保留可公开的正文与排版规范，不收录受限素材及完整内部 PDF。
+**v0.9.1 · 2026-12-02** — 已完成 94 页双语内部审阅版，包含第 1–6 章和附录 A–F，缺陷案例并入正文。完整编辑源包包含统一构建脚本、实际引用的本地素材及页码索引。公开仓库保留可公开的正文与排版规范，不收录受限素材及完整内部 PDF。
+
+v0.9.1 updates the interface language and LTR/RTL description in §1.2.3; all screenshots and other chapter content are retained.
+
+v0.9.1 更新第 1.2.3 节多语言及 LTR/RTL 布局说明；保留全部截图及其余正文。
 
 Next: review the integrated edition, complete high-value screenshots where available, and confirm image publication permission. See [MAINTENANCE.md](MAINTENANCE.md).
 
