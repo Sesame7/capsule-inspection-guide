@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Sesame Lu
 """Build the complete bilingual handbook or the independent production quick guide."""
 
 from __future__ import annotations
@@ -24,6 +26,14 @@ from pypdf import PdfReader
 ROOT = Path(__file__).resolve().parent
 EDITION_DATE = datetime(2026, 12, 28, tzinfo=UTC)
 VERSION = f"{EDITION_DATE:%Y.%m} · v0.10"
+PROJECT = "https://github.com/Sesame7/capsule-inspection-guide"
+CREDIT = (
+    f'<p class="credit">© 2026 <a href="{PROJECT}">Sesame Lu</a> · '
+    '原创文字 / <span lang="en">Original text</span> '
+    '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · '
+    f'<a href="{PROJECT}/blob/main/NOTICE.md">图像与数据除外 / '
+    '<span lang="en">Images and data excluded</span></a></p>'
+)
 
 
 @dataclass(frozen=True)
@@ -312,7 +322,7 @@ def assemble(
                 count=1,
                 flags=re.DOTALL,
             )
-            leaf = number(leaf, key, counts)
+            leaf = number(leaf, key, counts).replace("{{credit}}", CREDIT)
             for tag, value in values.items():
                 leaf = leaf.replace("{{" + tag + "}}", escape(value))
             if "{{" in leaf:
@@ -324,6 +334,7 @@ def assemble(
     if not quick:
         front = (
             read("front.html")
+            .replace("{{credit}}", CREDIT)
             .replace("{{chapters}}", contents(parts[:6], starts))
             .replace("{{appendices}}", contents(parts[6:], starts))
         )
@@ -445,6 +456,9 @@ def package_sources(destination: Path, cases: Path, index: Path) -> None:
         ".gitignore",
         ".gitattributes",
         "README.md",
+        "LICENSE",
+        "LICENSE-MIT",
+        "NOTICE.md",
         "MAINTENANCE.md",
         "DOCUMENT_STANDARD.md",
         "DOCUMENT_OUTLINE.md",

@@ -6,7 +6,7 @@
 
 本版以[检测软件 6cd84a2](https://github.com/Sesame7/capsule-vision-inspection/tree/6cd84a2c7c8d02263282e348cae6cfdf68969d1e)为基准。操作步骤、关键界面、统计定义、报告范围或现场验证结论有实质变化，或者发现错误时，修订相应内容。轻微外观变化可随下一次相关修订合并。无需定期重新发布。
 
-Use the tagged source tree or the [complete source archive](https://github.com/Sesame7/capsule-inspection-guide/releases/download/v0.10/capsule-inspection-guide-v0.10-source.zip). Both contain every image and case label required to build the guide. Update the affected pages when instructions, screens, reporting rules or verified examples change.
+For the original edition, use the tagged source tree or the [complete source archive](https://github.com/Sesame7/capsule-inspection-guide/releases/download/v0.10/capsule-inspection-guide-v0.10-source.zip). Both contain every image and case label required to build the guide. Update the affected pages when instructions, screens, reporting rules or verified examples change.
 
 ## 1. 定位改动 / Locate a change
 
@@ -25,7 +25,7 @@ Use the tagged source tree or the [complete source archive](https://github.com/S
 
 ## 2. 从干净副本构建 / Build from a clean checkout
 
-从本仓库的 `v0.10` 标签或解压后的完整源包根目录执行。只需手册工程和排版环境。已验证的环境为 Windows、Python 3.12、WeasyPrint 68.0、pypdf 7.4.2、Pango 1.56.4 和 Noto Sans SC。字体也可使用 Noto Sans CJK SC。不同字体或运行库可能改变换行，需重新检查版面。
+复现初版时，从 `v0.10` 标签或原始源包根目录执行。需要带署名和许可的版本时，使用当前主分支或许可补充包中的源码。只需手册工程和排版环境。已验证的环境为 Windows、Python 3.12、WeasyPrint 68.0、pypdf 7.4.2、Pango 1.56.4 和 Noto Sans SC。字体也可使用 Noto Sans CJK SC。不同字体或运行库可能改变换行，需重新检查版面。
 
 Use a separate Python 3.12 environment. Install Pango and a Simplified Chinese font (Noto Sans SC or Noto Sans CJK SC) before rendering. On Windows, set `WEASYPRINT_DLL_DIRECTORIES` in the current shell if Pango is outside the DLL search path. Check Fontconfig if Chinese text appears as boxes.
 
@@ -74,6 +74,10 @@ pdftoppm -f 54 -l 54 -singlefile -scale-to 1680 -png $pdf previews/report
 ```
 
 构建脚本用版本日期固定默认字体时间戳和源包内的文件时间。若已设置 `SOURCE_DATE_EPOCH`，字体工具沿用该值。核对下载文件时使用 Release 的 SHA-256 清单。自行重建时，字体、依赖或系统差异仍可能改变结果。
+
+从当前主分支构建时，源包还会收录 [CC BY 4.0](LICENSE)、[MIT](LICENSE-MIT) 和[素材范围说明](NOTICE.md)。分发离线 ZIP 时一并收录这三份文件。复核封面、附录 A 末页和独立速查末页的署名、许可链接与图像排除说明。替换配图时同步检查来源与使用权限。
+
+Builds from the current branch or the source in the license supplement include both license texts and `NOTICE.md` in the source archive. Include the same files in the offline ZIP and check the credit and links on the cover and at the end of both copies of Appendix A.
 
 源包包含列明的编辑源、预览、配图、案例值、`edition.index.json` 和包内 `SHA256SUMS.txt`。已有 ZIP 会保留，请为新归档选用新文件名。默认从仓库读取案例。如需交叉验证，`--cases` 可指定案例目录或相同版本的完整源包。
 

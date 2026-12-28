@@ -45,3 +45,11 @@ The four images show one position in a single inspection group. Exposures 2 and 
 The repository contains all illustrations, measurements, HTML, styles and build code for this edition. Both PDFs build from the same sources. The [offline ZIP](https://github.com/Sesame7/capsule-inspection-guide/releases/download/v0.10/capsule-inspection-guide-v0.10-offline.zip) opens in a browser after extraction.
 
 [构建与发布 / Build](MAINTENANCE.md)　·　[编辑规范 / Style](DOCUMENT_STANDARD.md)　·　[配图索引 / Images](assets/README.md)　·　[完整源包 / Source ZIP](https://github.com/Sesame7/capsule-inspection-guide/releases/download/v0.10/capsule-inspection-guide-v0.10-source.zip)
+
+## 许可与素材 / Reuse
+
+[下载附署名和许可的 v0.10 手册、速查及源文件 / Download v0.10 with credits, licenses and sources](https://github.com/Sesame7/capsule-inspection-guide/releases/download/v0.10/capsule-inspection-guide-v0.10-with-notices.zip)
+
+手册与速查的原创文字采用 [CC BY 4.0](LICENSE)，构建脚本采用 [MIT](LICENSE-MIT)。截图、实拍图、图形和案例数据的使用范围另见[素材说明与署名示例](NOTICE.md)。
+
+The original handbook and quick guide text is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The build script uses [MIT](LICENSE-MIT). For images, diagrams and case data, see [asset scope and sample credit](NOTICE.md).

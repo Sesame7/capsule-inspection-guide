@@ -1,6 +1,6 @@
 # 图像与示例数据 / Illustrations and examples
 
-[项目首页](README.md) · [逐图索引与旧名映射](assets/README.md) · [配图 SHA-256](assets/manifest.json) · [构建方法](MAINTENANCE.md)
+[项目首页](README.md) · [逐图索引与旧名映射](assets/README.md) · [配图 SHA-256](assets/manifest.json) · [构建方法](MAINTENANCE.md) · [素材授权范围 / Reuse](NOTICE.md)
 
 ## 演示批次 / DEMO-024
 

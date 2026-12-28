@@ -47,6 +47,9 @@ figure { margin-top: 2mm !important; margin-bottom: 2mm !important; }
   border-top: .7pt solid #97b2bf; font-size: 9.6pt; color: #35586a;
 }
 .cover-bottom span { font-size: 9pt; }
+.credit { font-size: 8pt; color: #475b6a; line-height: 1.4; margin: 3mm 0 0; }
+.credit a { color: #186166; text-decoration: underline; }
+.cover .credit { margin-top: 12mm; }
 .toc { page: toc; break-before: page; bookmark-level: 1; bookmark-label: attr(data-title); }
 .toc h1 { margin: 5mm 0 6.5mm; }
 .toc h1 span { font-size: 14pt; font-weight: 400; margin-left: 3mm; color: #486375; }
