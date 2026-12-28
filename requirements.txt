@@ -1,0 +1,2 @@
+pypdf==7.4.2
+weasyprint==68.0

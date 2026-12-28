@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 344" width="1440" height="344" role="img" aria-labelledby="b-title b-desc">
+  <title id="b-title">多通道胶囊视觉检测软件 · Multi-channel Capsule Vision Inspection</title>
+  <desc id="b-desc">用户与技术指南 v0.10. A marked spot on the third capsule in a row of six.</desc>
+  <defs>
+    <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r=".95" fill="#41637a"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset="0" stop-color="#102f47"/>
+      <stop offset="1" stop-color="#102f47" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="344" fill="#102f47"/>
+  <rect x="645" width="795" height="344" fill="url(#dots)"/>
+  <rect x="645" width="150" height="344" fill="url(#fade)"/>
+  <g font-family="'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif">
+    <path d="M58 63H102" stroke="#78dccb" stroke-width="5"/>
+    <text x="122" y="71" font-size="22" fill="#96e5d7" font-weight="600" letter-spacing="1.2">用户与技术指南</text>
+    <text x="314" y="71" font-size="21" fill="#96e5d7" font-weight="600" letter-spacing="2">USER &amp; TECHNICAL GUIDE</text>
+    <text x="54" y="164" font-size="56" letter-spacing=".7" fill="#f5fbfc" font-weight="700">多通道胶囊视觉检测软件</text>
+    <text x="56" y="216" font-size="31" fill="#c0d9e3" letter-spacing=".25">Multi-channel Capsule Vision Inspection</text>
+    <g font-size="23" font-weight="500">
+      <text x="58" y="293" fill="#f6cb82" letter-spacing="1">v0.10</text>
+      <path d="M151 271V295" stroke="#56788d" stroke-width="1.5"/>
+      <text x="178" y="293" fill="#c0d9e3" letter-spacing=".9">简体中文  /  English</text>
+    </g>
+  </g>
+  <g transform="translate(712 33)">
+    <path d="M0 140H704" stroke="#466e80" stroke-width="1" stroke-dasharray="3 5" fill="none"/>
+    <g id="capsule" transform="translate(48 43)">
+      <rect width="58" height="191" rx="29" fill="#e2ece8"/>
+      <path d="M48 54H58V162Q57 189 29 191Q47 183 48 162Z" fill="#b6cecd"/>
+      <path d="M6 54V162Q6 175 16 181" stroke="#f8fbf5" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <path d="M-2 99V31a31 31 0 0 1 62 0v68Z" fill="#f5f9f4"/>
+      <path d="M29 0A31 31 0 0 1 60 31V99H48V31Q48 8 29 0Z" fill="#c3d9d7"/>
+      <path d="M60 32V99H56V32Q56 15 46 6Q60 14 60 32Z" fill="#99bdbf"/>
+      <path d="M6 87V31Q6 16 18 10" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round"/>
+      <path d="M-1 93H59M0 99H58" stroke="#8dabae" stroke-width="1.2" fill="none"/>
+    </g>
+    <use xlink:href="#capsule" x="110"/>
+    <g transform="translate(268 43)">
+      <rect width="58" height="191" rx="29" fill="#e2ece8"/>
+      <path d="M48 54H58V162Q57 189 29 191Q47 183 48 162Z" fill="#b6cecd"/>
+      <path d="M6 54V162Q6 175 16 181" stroke="#f8fbf5" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <path d="M-2 99V31a31 31 0 0 1 62 0v68Z" fill="#72cabe"/>
+      <path d="M29 0A31 31 0 0 1 60 31V99H48V31Q48 8 29 0Z" fill="#469c9a"/>
+      <path d="M60 32V99H56V32Q56 15 46 6Q60 14 60 32Z" fill="#387e81"/>
+      <path d="M6 87V31Q6 16 18 10" fill="none" stroke="#afe5d8" stroke-width="4.6" stroke-linecap="round"/>
+      <path d="M-1 93H59M0 99H58" stroke="#285d67" stroke-width="1.2" fill="none"/>
+    </g>
+    <use xlink:href="#capsule" x="330"/>
+    <use xlink:href="#capsule" x="440"/>
+    <use xlink:href="#capsule" x="550"/>
+    <path d="M261 49V34H276M318 34H333V49M333 229V244H318M276 244H261V229" stroke="#8ddfd2" stroke-width="2.8" fill="none"/>
+    <circle cx="289" cy="110" r="6" fill="#11354a"/><rect x="276" y="97" width="26" height="26" fill="none" stroke="#ffe093" stroke-width="1.6"/>
+    <path d="M302 98L342 58V23" stroke="#ffe093" stroke-width="1.4" fill="none"/><circle cx="342" cy="23" r="3" fill="#ffe093"/>
+  </g>
+</svg>

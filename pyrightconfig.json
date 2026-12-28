@@ -1,0 +1,7 @@
+{
+  "include": [
+    "build_guide.py"
+  ],
+  "pythonVersion": "3.12",
+  "typeCheckingMode": "strict"
+}

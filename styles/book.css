@@ -1,0 +1,90 @@
+/* Shared print furniture. Each leaf is a stable, named PDF destination. */
+@page {
+  @top-right {
+    content: "{{version}}";
+    font: 7.5pt "Noto Sans CJK SC", "Noto Sans SC", sans-serif;
+    color: #436379;
+  }
+}
+h1, h2, h3, h4 { bookmark-level: none; }
+article.chapter { bookmark-level: 1; bookmark-label: attr(data-title); }
+.leaf { break-before: page; bookmark-level: 2; bookmark-label: attr(data-title); }
+.leaf .page { break-after: auto; }
+.home {
+  float: right; font-size: 7.9pt; color: #296c72; font-weight: 500;
+  letter-spacing: 0; text-decoration: none; border-bottom: .5pt solid #bbd6d6;
+}
+figcaption { font-size: 8pt !important; line-height: 1.35 !important; margin-top: 1.3mm !important; }
+figcaption span { font-size: 7.8pt !important; line-height: 1.35 !important; }
+figure { margin-top: 2mm !important; margin-bottom: 2mm !important; }
+#sec-5-4-2 .tiny th, #sec-5-4-2 .tiny td { padding-top: 1.3mm; padding-bottom: 1.3mm; }
+#sec-5-4-2 .twocol img { max-height: 45mm; width: auto; max-width: 100%; margin: 0 auto; }
+#D-4 .roi > div:first-child { width: 15.5mm; }
+#D-4 .split { margin: 1.5mm 0; }
+#D-4 .step { padding: 1.5mm 0; }
+#D-4 .icons { margin: 1mm 0; }
+
+@page cover {
+  @top-left { content: none; } @top-right { content: none; }
+  @bottom-left { content: none; } @bottom-right { content: none; }
+}
+@page toc { @bottom-left { content: "目录   /   CONTENTS"; } }
+.cover { page: cover; position: relative; height: 262mm; padding-top: 5mm; }
+.edition, .cover-bottom, .shortcuts { display: flex; justify-content: space-between; align-items: baseline; }
+.edition {
+  color: #186166; font-size: 12pt; font-weight: 600; border-top: 2.6pt solid #176a6a;
+  padding: 4mm 0 0; margin-bottom: 20mm;
+}
+.edition span[lang="en"] { font-size: 9pt; letter-spacing: 1.2pt; }
+.cover h1 { margin: 0 0 6mm; color: #112f47; font-weight: 700; font-size: 36pt; line-height: 1.24; }
+.cover-en { font-weight: 400; font-size: 19pt; color: #37586c; line-height: 1.27; }
+.cover-art { margin: 15mm 0 8mm; }
+.cover-art svg { display: block; width: 100%; height: auto; }
+.topics { font-weight: 500; color: #123c52; font-size: 13pt; }
+.topic-en { color: #446878; font-size: 10.5pt; margin-top: 1.6mm; }
+.cover-bottom {
+  position: absolute; bottom: 1mm; left: 0; right: 0; padding: 4mm 0 0;
+  border-top: .7pt solid #97b2bf; font-size: 9.6pt; color: #35586a;
+}
+.cover-bottom span { font-size: 9pt; }
+.toc { page: toc; break-before: page; bookmark-level: 1; bookmark-label: attr(data-title); }
+.toc h1 { margin: 5mm 0 6.5mm; }
+.toc h1 span { font-size: 14pt; font-weight: 400; margin-left: 3mm; color: #486375; }
+.toc-row {
+  border-top: .65pt solid #b6cbd3; padding: 4.6mm 0; display: flex; align-items: baseline;
+  gap: 3mm; color: #19394f; text-decoration: none; break-inside: avoid;
+}
+.toc-row b { width: 13mm; color: #246f73; font-size: 15pt; }
+.toc-row strong { font-weight: 600; font-size: 12.1pt; }
+.toc-row em { display: block; font-style: normal; font-size: 10.5pt; color: #355267; }
+.toc-row small { display: block; font-size: 8.8pt; color: #4b6574; margin-top: 1.25mm; line-height: 1.4; }
+.folio { margin-left: auto; font-size: 12pt; font-weight: 600; }
+.shortcuts { margin-top: 5mm; border-top: 1.3pt solid #246f73; padding-top: 3mm; }
+.shortcuts a { color: #216467; font-size: 9pt; font-weight: 500; text-decoration: none; }
+@media screen {
+  body { background: #e8eef0; }
+  .leaf, .toc, .cover {
+    width: 210mm; max-width: 100%; background: white; padding: 15mm 17mm;
+    margin: 0 auto 7mm; min-height: 297mm; box-shadow: 0 1px 8px #0002;
+  }
+  .cover-bottom { bottom: 15mm; left: 17mm; right: 17mm; }
+  .toc-row:hover, .home:hover, .shortcuts a:hover { background: #eef7f6; }
+}
+
+.ref-link { text-decoration: none; color: #1b6468; border-bottom: .5pt solid #bbd6d6; }
+.lang-list { padding: 3mm; text-align: center; color: #205768; background: #eef4f4; font-size: 9pt; line-height: 1.55; font-weight: 500; }
+#sec-4-1-1 figure, #sec-5-2-2 > figure:first-of-type { margin-left: auto; margin-right: auto; }
+
+[id="6-1-2"] > figure:first-of-type { max-width: 134mm; }
+#sec-5-2-3 h2, #sec-5-3-4 h2 { margin-top: 2mm; }
+#sec-5-2-3 > p, #sec-5-3-4 > p { margin-bottom: 1.8mm; }
+#sec-5-2-3 .keyline, #sec-5-3-4 .keyline { margin-top: 2mm; }
+#sec-5-2-3 figure { max-width: 159mm; margin-left: auto; margin-right: auto; }
+#sec-5-3-4 .guide-table td, #sec-5-3-4 .guide-table th { padding: 1.6mm 2.1mm; }
+#sec-5-3-4 .guide-table td:first-child { width: 20%; }
+#sec-5-3-4 .guide-table td:last-child { width: 22%; }
+
+.lang-list span { display: block; margin-top: 1mm; font-size: 8.6pt; color: #3a5868; font-weight: normal; }
+[id="6-2-2"] .split > div:first-child { width: 22mm; }
+#sec-5-3-1 > .step { padding: 2.5mm 0; }
+#E-3 td { padding-top: 2mm; padding-bottom: 2mm; }
